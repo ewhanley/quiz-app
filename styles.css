@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-text: #2E2E2E;
+    --primary-background: #FFFFFF;
+    --accent-red: #FC6060;
+    --accent-green: #49FE58;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px;
+}
+
+main {
+    display: flex;
+    flex: 1;
+}
+
+#question-container, #score-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 50%;
+    background-color: var(--primary-background);
+    border: 1px solid var(--primary-text);
+    border-radius: 8pz;
+} 
+
+
+
+
