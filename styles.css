@@ -37,6 +37,9 @@ main {
     border-radius: 8pz;
 } 
 
+#score-container, .hidden {
+    display: none;
+}
 
 
 
